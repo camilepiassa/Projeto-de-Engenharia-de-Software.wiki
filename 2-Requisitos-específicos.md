@@ -1,5 +1,5 @@
 ## 2.2 Requisitos funcionais
-### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
+## 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
 SISTEMA DE CRIAÇÃO DE DOCUMENTOS POLICIAIS - SCDP - SISTEMA DE CRIAÇÃO DE RELATÓRIOS POLICIAIS - SCRP: O sistema inicia quando o policial insere o Inquérito Policial no Sistema SPJ e encaminha para a análise do delegado. O delegado analisa o Inquérito Policial e permite a continuidade do sistema. O estagiário irá realizar o Relatório Policial e, após a análise e assinatura do delegado, o estagiário irá inserir o Relatório Policial no Sistema SPJ.
 
 
@@ -28,7 +28,7 @@ rectangle  "Sistema SPJ" {
 
 ![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/assets/133797327/07a10f5a-6916-4660-9d92-31b9840e3596)
 
-### 2.2.2 Fluxos dos casos de uso
+## 2.2.2 Fluxos dos casos de uso
 ### 2.2.2.1 Caso de Uso expandido "Solicitar Relatório"
 O sistema se inicia quando o Policial solicita o encerramento das investigações, assim o Sistema SPJ encaminha o IP para o Delegado que irá analisar e optar se está pronto para ser finalizado. Caso o Delegado optar por finalizar o Inquérito o sistema encaminhará o IP para o estagiário, senão o sistema devolverá ao policial.
 
