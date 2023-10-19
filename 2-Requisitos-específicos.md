@@ -10,7 +10,7 @@ Em planejamento.
 ### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
 SISTEMA DE CRIAÇÃO DE DOCUMENTOS POLICIAIS - SCDP - SISTEMA DE CRIAÇÃO DE RELATÓRIOS POLICIAIS - SCRP: O sistema inicia quando o policial insere o Inquérito Policial no Sistema SPJ e encaminha para a análise do delegado. O delegado analisa o Inquérito Policial e permite a continuidade do sistema. O estagiário irá realizar o Relatório Policial e, após a análise e assinatura do delegado, o estagiário irá inserir o Relatório Policial no Sistema SPJ.
 
-
+```
 actor Delegado 
 actor Policial
 actor Estagiário
@@ -33,6 +33,7 @@ rectangle  "Sistema SPJ" {
  (Inserir Relatório) ..> (Assinar Relatório) : <include>
  (Finalizar Inquérito) ..> (Analisar Inquérito) : <include>
 }
+```
 
 ![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/assets/133797327/07a10f5a-6916-4660-9d92-31b9840e3596)
 
@@ -42,7 +43,7 @@ rectangle  "Sistema SPJ" {
 O sistema se inicia quando o Policial solicita o encerramento das investigações, assim o Sistema SPJ encaminha o IP para o Delegado que irá analisar e optar se está pronto para ser finalizado. Caso o Delegado optar por finalizar o Inquérito o sistema encaminhará o IP para o estagiário, senão o sistema devolverá ao policial.
 
 ![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/assets/133797327/1edfebee-7375-4299-b9a0-db54636193c3)
-
+```
 @startuml
 !theme cloudscape-design
 <style>
@@ -100,12 +101,12 @@ else ([Não])
 stop
 }
 @enduml
-
+```
 ### 2.2.2.2 Caso de Uso expandido "Realizar Relatório"
 O sistema inicia quando o Delegado permite a realização do relatório e informa as anotações essenciais, o Sistema SPJ irá encaminhar o IP para a secretaria. O estagiário criará o relatório, o Sistema SPJ irá preencher os dados de forma automática, o estagiário irá conferir as informações automáticas, transcrever as oitivas e adicionar as anotações necessárias. Após isso o estagiário vai finalizar  o Relatório Policial e o Sistema SPJ enviará o Relatório Policial para análise.
 
 ![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/assets/133797327/71c0a19e-6dbe-47f5-bae8-a2b15461e0b2)
-
+```
 @startuml
 !theme cloudscape-design
 <style>
@@ -162,14 +163,14 @@ partition SCDP-SCRP{
 stop
 }
 @enduml
-
+```
 
 ### 2.2.2.3 Caso de Uso expandido "Conferir Relatório"
 O sistema inicia quando o estagiário finaliza o Relatório Policial e o sistema encaminha para o Delegado. O Delegado irá analisar e verificar se o documento pode ou não ser inserido no sistema. Caso o documento possa ser inserido, o Sistema SPJ irá atribuir ele ao IP. Caso não possa o Delegado irá informar o erro, o Sistema SPJ devolverá para a secretaria, o estagiário irá refazer e o Sistema SPJ irá devolver para uma nova análise.
 
 ![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/assets/133797327/778913c3-318d-4718-8e58-f66257572561)
 
-
+```
 LineColor #20B2AA
 BackgroundColor transparent
 }
@@ -209,4 +210,4 @@ else ([Não])
 stop
 }
 @enduml
-
+```
