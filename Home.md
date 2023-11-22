@@ -25,31 +25,36 @@ Por fim, os atributos não funcionais envolvem velocidade de resposta entre os u
 O projeto "SISTEMA DE CRIAÇÃO DE RELATÓRIOS POLICIAIS - SCRP" é uma iniciativa abrangente que visa melhorar a experiência dos seus usuários e a eficiência operacional por meio de funções bem definidas e requisitos funcionais e não funcionais cuidadosamente considerados. Com os objetivos estabelecidos e os usuários em mente, este sistema promete ser uma solução valiosa para a organização como um todo.
 
 ##  1.2 Plataforma de desenvolvimento 
-Hardware necessário: Um computador com capacidade de 16 a 32 GB de RAM, 256GB de SSD, I7, com Acesso a Internet e a virtualuização AWS.
-Sistema Operacional: Java é uma linguagem multiplataforma, portanto, você pode usar Windows, macOS ou Linux como sistema operacional de desenvolvimento.
-Ferramenta de Software: Java Development Kit (JDK)
-IDE:  IntelliJ IDEA. Frameworks: JavaFX . Gerenciador de pacotes: Maven ou Gradle . Banco de dados: MySQL.
+Hardware necessário: Um computador com capacidade de 16 a 32 GB de RAM, 256GB de SSD, I7, com Acesso a Internet e a virtualização. AWS.<br />
+Sistema Operacional: Java é uma linguagem multiplataforma, portanto, você pode usar Windows, macOS ou Linux como sistema operacional de desenvolvimento.<br />
+Ferramenta de Software: Java Development Kit (JDK).<br />
+IDE:  IntelliJ IDEA. Frameworks: JavaFX . Gerenciador de pacotes: Maven ou Gradle.<br />
+Banco de dados: MySQL.<br />
 
 ## 1.3 Plataforma de operação 
-Hardware: Processador Intel Core i5, 8 GB de RAM, disco rígido de 500 GB. Sistema Operacional: Windows 10, macOSX, Ubuntu Linux. Navegador Web: Google Chrome, Mozilla Firefox, Microsoft Edge. Banco de Dados: MySQL. Linguagens de Programação: Java. Java Runtime Environment (JRE). Frameworks e Bibliotecas: JavaFX(Java).
+Hardware: Processador Intel Core i5, 8 GB de RAM, disco rígido de 500 GB.<br />
+Sistema Operacional: Windows 10, macOSX, Ubuntu Linux.<br />
+Navegador Web: Google Chrome, Mozilla Firefox, Microsoft Edge.<br />
+Banco de Dados: MySQL. Linguagens de Programação: Java. Java Runtime Environment (JRE).<br />
+Frameworks e Bibliotecas: JavaFX(Java).<br />
 
 ## 1.4 Definições e siglas 
-•	SPJ - Sistema Judiciário Policial.
-•	IP - Inquérito Policial.
-•	SI - Setor Investigativo.
+• SPJ - Sistema Judiciário Policial.<br />
+• IP - Inquérito Policial.<br />
+• SI - Setor Investigativo.<br />
 
 ## 1.5 Perspectiva do produto
 ### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
 Modo de operação baseado em interface gráfica de usuário (GUI): o sistema é acessado por meio de uma interface gráfica interativa, como botões, menus e janelas. 
 
 ## 1.6 Funções do produto
-R1.0 Melhorar a eficiência e precisão do envio e recebimento de documentos entre os policiais.
-R1.1 Realizar modificações em documentos.
-R1.2 Criar documentos de forma automática.
-R1.3 Integrar os diversos setores da Delegacia de Polícia sendo eles o setor Cartorário, SI, Plantão, Secretaria e Gabinete do Delegado.
-R1.5 Permitir que os setores encaminhem documentos entre setores e policiais.
-R1.6 Permitir que os policiais acompanhem o status do IP e qual o policial é responsável.
-R1.7 Aceitar documentos já criados e inserir no sistema.
+R1.0 Melhorar a eficiência e precisão do envio e recebimento de documentos entre os policiais.<br />
+R1.1 Realizar modificações em documentos.<br />
+R1.2 Criar documentos de forma automática.<br />
+R1.3 Integrar os diversos setores da Delegacia de Polícia sendo eles o setor Cartorário, SI, Plantão, Secretaria e Gabinete do Delegado.<br />
+R1.5 Permitir que os setores encaminhem documentos entre setores e policiais.<br />
+R1.6 Permitir que os policiais acompanhem o status do IP e qual o policial é responsável.<br />
+R1.7 Aceitar documentos já criados e inserir no sistema.<br />
 
 ## 1.7 Características dos usuários 
 Policial: Responsável pela criação e andamento do Inquérito Policial. O policial usará o sistema de forma contínua para adicionar e criar documentos, realizar solicitações e demais etapas do Inquérito. O policial irá encaminhar, pelo sistema, o IP para análise e após a devoluta do Relatório Policial, finalizar o processo de fechamento e encaminhamento do IP.  Nível de instrução elevado sendo necessário possuir graduação.
@@ -59,16 +64,16 @@ Estagiário: Responsável pela criação e inserção do Relatório no Sistema. 
 Delegado de Polícia: O responsável pela supervisão de todas as etapas desenvolvidas durante o processo. Nível de instrução elevado, com graduação em Direito. O delegado usará o sistema de forma contínua para validar o segmento do Inquérito e a realização do Relatório.
 
 ## 1.8 Restrições 
-•	Lei Geral de Proteção de Dados (LGPD
-•	Lei de Acesso à Informação (LAI)
-•	Leis Estaduais e Municipais
-•	Lei do Processo Administrativo Federal (Lei nº 9.784/1999)
-•	Normas de Segurança de Dados
-•	Direitos Humanos e Garantias Individuais
-•	Normas de Acessibilidade
-•	Normas de Ética e Conduta Profissional
-•	Normas de Segurança Pública
-•	Regulamentos de Tecnologia da Informação
+•	Lei Geral de Proteção de Dados (LGPD);<br />
+•	Lei de Acesso à Informação (LAI);<br />
+•	Leis Estaduais e Municipais;<br />
+•	Lei do Processo Administrativo Federal (Lei nº 9.784/1999);<br />
+•	Normas de Segurança de Dados;<br />
+•	Direitos Humanos e Garantias Individuais;<br />
+•	Normas de Acessibilidade;<br />
+•	Normas de Ética e Conduta Profissional;<br />
+•	Normas de Segurança Pública;<br />
+•	Regulamentos de Tecnologia da Informação;<br />
 
 ## 1.9 Hipóteses de trabalho 
 Não se aplica.
@@ -76,10 +81,8 @@ Não se aplica.
 ## 2.1 Interfaces externas
 
 ### 2.1.1 Visão geral 
-Em planejamento.
 
 ### 2.1.2 Requisitos para interfaces gráficas de usuário 
-Em planejamento.
 
 ## 2.2 Requisitos funcionais
 ### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
