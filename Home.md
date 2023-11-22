@@ -5,3 +5,284 @@
 Aluna Camile Favero Piassa
 
 ### Chapecó, 15 de outubro de 2023.
+
+## 1.1 Resumo do Projeto
+
+### 1.1.1 Descrição Textual.
+SISTEMA DE CRIAÇÃO DE DOCUMENTOS POLICIAIS - SCDP - SISTEMA DE CRIAÇÃO DE RELATÓRIOS POLICIAIS - SCRP: O sistema inicia quando o policial insere o Inquérito Policial no Sistema SPJ e encaminha para a análise do delegado. O delegado analisa o Inquérito Policial e permite a continuidade do sistema. O estagiário irá realizar o Relatório Policial e, após a análise e assinatura do delegado, o estagiário irá inserir o Relatório Policial no Sistema SPJ.
+
+### 1.1.2 Características gerais do "Sistema de Criação de Documentos Policiais - SCDP e Sistema de Criação de Relatórios Policiais - SCL":
+O sistema procurará fornecer uma solução abrangente para otimizar o processo de realização de Relatórios Policiais. Isso visa melhorar a eficiência operacional interna da Delegacia de Polícia Civil. O sistema será projetado para servir para policiais e estagiários envolvidos no processo.
+
+Os clientes envolvidos neste sistema são os próprios policiais e demais estagiários. Eles desempenham um papel crucial no processo de realização dos Relatórios Policiais. O sistema será projetado para atender às necessidades de diversas Delegacias de Polícia Civil, desde usuários com conhecimento básico de tecnologia até os mais proficientes. Isso garante que a resolução da etapa seja rápida, eficiente e prática para todos.
+
+Os objetivos estabelecidos para o SCRP são multifacetados e visam aprimorar diversos aspectos. Primeiramente, o sistema irá procurar melhoria na eficiência e praticidade na realização dos Relatórios Policiais, reduzindo erros e diminuindo o tempo gasto ao realizar a tarefa. A otimização da comunicação entre delegados, policiais e estagiários será uma prioridade. O sistema também integrará perfeitamente informações básicas que já constam no Inquérito Policial não sendo necessário que a mesma informação seja adicionada novamente.
+
+No que diz respeito às funções do sistema, ele desempenhará um papel central na realização dos objetivos mencionados anteriormente. Isso inclui o envio do Inquérito Policial, análise do Inquérito Policial, realização do Relatório Policial, análise do Relatório Policial e assinatura do Relatório Policial. Além disso, o sistema registrará informações essenciais para a realização do Relatório Policial, proporcionando uma visão abrangente das operações.
+
+Por fim, os atributos não funcionais envolvem velocidade de resposta entre os usuários para garantir que o processo ocorra de forma ágil. O modelo de persistência de dados, como sistemas de gerenciamento de banco de dados, armazenará informações críticas. Além disso, as restrições de design, incluindo regulamentações legais como a Lei Geral de Proteção de Dados serão respeitadas. A usabilidade, confiabilidade, segurança e eficiência são atributos de qualidade que devem ser mantidos para garantir a satisfação dos usuários e o sucesso geral do sistema.
+
+O projeto "SISTEMA DE CRIAÇÃO DE RELATÓRIOS POLICIAIS - SCRP" é uma iniciativa abrangente que visa melhorar a experiência dos seus usuários e a eficiência operacional por meio de funções bem definidas e requisitos funcionais e não funcionais cuidadosamente considerados. Com os objetivos estabelecidos e os usuários em mente, este sistema promete ser uma solução valiosa para a organização como um todo.
+
+##  1.2 Plataforma de desenvolvimento 
+Hardware necessário: Um computador com capacidade de 16 a 32 GB de RAM, 256GB de SSD, I7, com Acesso a Internet e a virtualuização AWS.
+Sistema Operacional: Java é uma linguagem multiplataforma, portanto, você pode usar Windows, macOS ou Linux como sistema operacional de desenvolvimento.
+Ferramenta de Software: Java Development Kit (JDK)
+IDE:  IntelliJ IDEA. Frameworks: JavaFX . Gerenciador de pacotes: Maven ou Gradle . Banco de dados: MySQL.
+
+## 1.3 Plataforma de operação 
+Hardware: Processador Intel Core i5, 8 GB de RAM, disco rígido de 500 GB. Sistema Operacional: Windows 10, macOSX, Ubuntu Linux. Navegador Web: Google Chrome, Mozilla Firefox, Microsoft Edge. Banco de Dados: MySQL. Linguagens de Programação: Java. Java Runtime Environment (JRE). Frameworks e Bibliotecas: JavaFX(Java).
+
+## 1.4 Definições e siglas 
+•	SPJ - Sistema Judiciário Policial.
+•	IP - Inquérito Policial.
+•	SI - Setor Investigativo.
+
+## 1.5 Perspectiva do produto
+### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
+Modo de operação baseado em interface gráfica de usuário (GUI): o sistema é acessado por meio de uma interface gráfica interativa, como botões, menus e janelas. 
+
+## 1.6 Funções do produto
+R1.0 Melhorar a eficiência e precisão do envio e recebimento de documentos entre os policiais.
+R1.1 Realizar modificações em documentos.
+R1.2 Criar documentos de forma automática.
+R1.3 Integrar os diversos setores da Delegacia de Polícia sendo eles o setor Cartorário, SI, Plantão, Secretaria e Gabinete do Delegado.
+R1.5 Permitir que os setores encaminhem documentos entre setores e policiais.
+R1.6 Permitir que os policiais acompanhem o status do IP e qual o policial é responsável.
+R1.7 Aceitar documentos já criados e inserir no sistema.
+
+## 1.7 Características dos usuários 
+Policial: Responsável pela criação e andamento do Inquérito Policial. O policial usará o sistema de forma contínua para adicionar e criar documentos, realizar solicitações e demais etapas do Inquérito. O policial irá encaminhar, pelo sistema, o IP para análise e após a devoluta do Relatório Policial, finalizar o processo de fechamento e encaminhamento do IP.  Nível de instrução elevado sendo necessário possuir graduação.
+
+Estagiário: Responsável pela criação e inserção do Relatório no Sistema. Preferível que seja um estagiário de nível superior. Nível de instrução mediana, sendo necessário estarem matriculados em uma universidade ou escola. Terá acesso limitado ao sistema sendo possível apenas a leitura dos dados do Inquérito Policial e criação do documento Relatório Policial que apenas será aceito pelo sistema após a análise e assinatura do Delegado.
+
+Delegado de Polícia: O responsável pela supervisão de todas as etapas desenvolvidas durante o processo. Nível de instrução elevado, com graduação em Direito. O delegado usará o sistema de forma contínua para validar o segmento do Inquérito e a realização do Relatório.
+
+## 1.8 Restrições 
+•	Lei Geral de Proteção de Dados (LGPD
+•	Lei de Acesso à Informação (LAI)
+•	Leis Estaduais e Municipais
+•	Lei do Processo Administrativo Federal (Lei nº 9.784/1999)
+•	Normas de Segurança de Dados
+•	Direitos Humanos e Garantias Individuais
+•	Normas de Acessibilidade
+•	Normas de Ética e Conduta Profissional
+•	Normas de Segurança Pública
+•	Regulamentos de Tecnologia da Informação
+
+## 1.9 Hipóteses de trabalho 
+Não se aplica.
+
+## 2.1 Interfaces externas
+
+### 2.1.1 Visão geral 
+Em planejamento.
+
+### 2.1.2 Requisitos para interfaces gráficas de usuário 
+Em planejamento.
+
+## 2.2 Requisitos funcionais
+### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
+SISTEMA DE CRIAÇÃO DE DOCUMENTOS POLICIAIS - SCDP - SISTEMA DE CRIAÇÃO DE RELATÓRIOS POLICIAIS - SCRP: O sistema inicia quando o policial insere o Inquérito Policial no Sistema SPJ e encaminha para a análise do delegado. O delegado analisa o Inquérito Policial e permite a continuidade do sistema. O estagiário irá realizar o Relatório Policial e, após a análise e assinatura do delegado, o estagiário irá inserir o Relatório Policial no Sistema SPJ.
+
+```
+actor Delegado 
+actor Policial
+actor Estagiário
+actor Sistema
+rectangle  "Sistema SPJ" {
+  Estagiário -- (Realizar Relatório)
+  Delegado -- (Analisar Relatório)
+  Delegado -- (Assinar Relatório)
+  top to bottom direction
+  Delegado -- (Analisar Inquérito)
+  Policial -- (Finalizar Inquérito)
+  Estagiário -- (Inserir Relatório)
+  Sistema -- (Inserir Relatório)
+  Sistema -- (Finalizar Inquérito)
+  Sistema - (Analisar Inquérito)
+  Sistema -- (Analisar Relatório)
+  (Realizar Relatório) ..> (Finalizar Inquérito) 
+  (Inserir Relatório) ..> (Realizar Relatório) : <include>
+ (Inserir Relatório) ..> (Analisar Relatório) : <include>
+ (Inserir Relatório) ..> (Assinar Relatório) : <include>
+ (Finalizar Inquérito) ..> (Analisar Inquérito) : <include>
+}
+```
+
+![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/assets/133797327/07a10f5a-6916-4660-9d92-31b9840e3596)
+
+###  2.2.2 Fluxos dos casos de uso
+
+### 2.2.2.1 Caso de Uso expandido "Solicitar Relatório"
+O sistema se inicia quando o Policial solicita o encerramento das investigações, assim o Sistema SPJ encaminha o IP para o Delegado que irá analisar e optar se está pronto para ser finalizado. Caso o Delegado optar por finalizar o Inquérito o sistema encaminhará o IP para o estagiário, senão o sistema devolverá ao policial.
+
+![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/assets/133797327/1edfebee-7375-4299-b9a0-db54636193c3)
+```
+@startuml
+!theme cloudscape-design
+<style>
+activityDiagram {
+FontName arial
+FontSize 18
+diamond {
+BackgroundColor #007FFF
+FontColor White
+FontName arial
+FontSize 25
+}
+arrow {
+FontColor #FF0000
+FontName arial
+FontSize 15
+}
+partition {
+FontSize 25
+RoundCorner 10
+BackgroundColor #F8F8FF
+}
+note {
+FontColor #000000
+LineColor #20B2AA
+BackgroundColor transparent
+}
+}
+document {
+LineColor #000000
+RoundCorner 30
+}
+</style>
+
+' --- Diagrama de Atividades ---
+|Policial|
+start
+partition SCDP-SCRP{
+:1 - Solicitar encerramento das investigações;
+|Sistema SPJ|
+:2 - Encaminhar IP para análise;
+|Delegado|
+:3 - Analisar IP;
+|Delegado|
+if (Está pronto para ser finalizado?) then ([Sim])
+  |Sistema SPJ|
+  :4 - Encaminhar para a secretaria;
+else ([Não])
+  |Sistema SPJ|
+  :5 - Encaminhar para policial;
+  stop
+  endif
+
+|Sistema SPJ|
+stop
+}
+@enduml
+```
+### 2.2.2.2 Caso de Uso expandido "Realizar Relatório"
+O sistema inicia quando o Delegado permite a realização do relatório e informa as anotações essenciais, o Sistema SPJ irá encaminhar o IP para a secretaria. O estagiário criará o relatório, o Sistema SPJ irá preencher os dados de forma automática, o estagiário irá conferir as informações automáticas, transcrever as oitivas e adicionar as anotações necessárias. Após isso o estagiário vai finalizar  o Relatório Policial e o Sistema SPJ enviará o Relatório Policial para análise.
+
+![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/assets/133797327/71c0a19e-6dbe-47f5-bae8-a2b15461e0b2)
+```
+@startuml
+!theme cloudscape-design
+<style>
+activityDiagram {
+FontName arial
+FontSize 18
+diamond {
+BackgroundColor #007FFF
+FontColor White
+FontName arial
+FontSize 25
+}
+arrow {
+FontColor #FF0000
+FontName arial
+FontSize 15
+}
+partition {
+FontSize 25
+RoundCorner 10
+BackgroundColor #F8F8FF
+}
+note {
+FontColor #000000
+LineColor #20B2AA
+BackgroundColor transparent
+}
+}
+document {
+LineColor #000000
+RoundCorner 30
+}
+</style>
+
+' --- Diagrama de Atividades ---
+|DELEGADO|
+start
+partition SCDP-SCRP{
+:1 - Permitir a realização do Relatório;
+:2 - Informa anotações essenciais;
+|Sistema SPJ|
+:3 - Encaminhar IP para a secretaria;
+|Estagiário|
+:4 - Criar Relatório;
+|Sistema SPJ|
+:5 - Preencher dados já informados;
+|Estagiário|
+:6 - Conferir dados automáticos;
+:7 - Transcrever as oitivas e anotações necessárias;
+:8 - Finalizar Relatório;
+|Sistema SPJ|
+:9 - Encaminhar Relatório pro Delegado;
+
+stop
+}
+@enduml
+```
+
+### 2.2.2.3 Caso de Uso expandido "Conferir Relatório"
+O sistema inicia quando o estagiário finaliza o Relatório Policial e o sistema encaminha para o Delegado. O Delegado irá analisar e verificar se o documento pode ou não ser inserido no sistema. Caso o documento possa ser inserido, o Sistema SPJ irá atribuir ele ao IP. Caso não possa o Delegado irá informar o erro, o Sistema SPJ devolverá para a secretaria, o estagiário irá refazer e o Sistema SPJ irá devolver para uma nova análise.
+
+![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/assets/133797327/778913c3-318d-4718-8e58-f66257572561)
+
+```
+LineColor #20B2AA
+BackgroundColor transparent
+}
+}
+document {
+LineColor #000000
+RoundCorner 30
+}
+</style>
+
+' --- Diagrama de Atividades ---
+|Estagiário|
+start
+partition SCDP-SCRP{
+:1 - Finalizar Relatório Policial;
+|Sistema SPJ|
+:2 - Encaminhar IP para análise;
+|Delegado|
+:3 - Analisar Relatório Policial;
+|Delegado|
+if (Pode ser inserido no sistema?) then ([Sim])
+  |Sistema SPJ|
+  :4 - Permitir atribuição do Relatório no IP;
+else ([Não])
+  |Delegado|
+  :5 - Informa os erros;
+  |Sistema SPJ|
+  :6 - Encaminha para a Secretaria;
+  |Estagiário|
+  :7 - Refazer Relatório;
+  |Sistema SPJ|
+  :8 - Encaminha para o Delegado;
+  stop
+  endif
+
+|Sistema SPJ|
+stop
+}
+@enduml
+```
