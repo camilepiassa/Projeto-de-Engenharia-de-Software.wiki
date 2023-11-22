@@ -25,6 +25,9 @@ Por fim, os atributos não funcionais envolvem velocidade de resposta entre os u
 O projeto "SISTEMA DE CRIAÇÃO DE RELATÓRIOS POLICIAIS - SCRP" é uma iniciativa abrangente que visa melhorar a experiência dos seus usuários e a eficiência operacional por meio de funções bem definidas e requisitos funcionais e não funcionais cuidadosamente considerados. Com os objetivos estabelecidos e os usuários em mente, este sistema promete ser uma solução valiosa para a organização como um todo.
 
 ##  1.2 Plataforma de desenvolvimento 
+
+Utilizaremos a linguagem Java para desenvolver o sistema.
+
 Hardware necessário: Um computador com capacidade de 16 a 32 GB de RAM, 256GB de SSD, I7, com Acesso a Internet e a virtualização. AWS.<br />
 Sistema Operacional: Java é uma linguagem multiplataforma, portanto, você pode usar Windows, macOS ou Linux como sistema operacional de desenvolvimento.<br />
 Ferramenta de Software: Java Development Kit (JDK).<br />
@@ -35,7 +38,8 @@ Banco de dados: MySQL.<br />
 Hardware: Processador Intel Core i5, 8 GB de RAM, disco rígido de 500 GB.<br />
 Sistema Operacional: Windows 10, macOSX, Ubuntu Linux.<br />
 Navegador Web: Google Chrome, Mozilla Firefox, Microsoft Edge.<br />
-Banco de Dados: MySQL. Linguagens de Programação: Java. Java Runtime Environment (JRE).<br />
+Banco de Dados: MySQL.<br />
+Linguagens de Programação: Java. Java Runtime Environment (JRE).<br />
 Frameworks e Bibliotecas: JavaFX(Java).<br />
 
 ## 1.4 Definições e siglas 
@@ -45,7 +49,7 @@ Frameworks e Bibliotecas: JavaFX(Java).<br />
 
 ## 1.5 Perspectiva do produto
 ### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
-Modo de operação baseado em interface gráfica de usuário (GUI): o sistema é acessado por meio de uma interface gráfica interativa, como botões, menus e janelas. 
+Modo de operação baseado em interface gráfica de usuário (GUI): o sistema é acessado por meio de uma interface gráfica simples e interativa, visando agilidade e facilitando a conferência e o monitoramento mostrando a fase de andamento que o Inquérito Policial se encontra, quem é o atual responsável e quais ações foram realizadas por pessoas específicas. 
 
 ## 1.6 Funções do produto
 R1.0 Melhorar a eficiência e precisão do envio e recebimento de documentos entre os policiais.<br />
