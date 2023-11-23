@@ -140,7 +140,7 @@ Propósito: Finalizar o Inquérito Policial e iniciar a solitação para a reali
 Descrição: O Cliente chega ao balcão de atendimento e solicita um pedido do cardápio e efetua o
 pagamento.<br />
 Tipo: Primário, essencial.<br />
-Referência: R1.0, R1.2, R1.3, R1.5, R1.6.<br />
+Referência: R1.0, R1.2, R1.3, R1.4, R1.5, R1.6.<br />
 
 Sequências Típicas de Eventos:
 |                   Ação do Ator                                         |            Resposta do Sistema         | 
@@ -271,7 +271,7 @@ RoundCorner 30
 start
 partition SCDP-SCRP{
 :1 - Permitir a realização do Relatório;
-:2 - Informa anotações essenciais;
+:2 - Informar anotações essenciais;
 |Sistema SPJ|
 :3 - Encaminhar IP para a secretaria;
 |Estagiário|
@@ -296,15 +296,17 @@ Atores: Delegado, Policial e estagiário.<br />
 Propósito: Finalizar o Inquérito Policial e iniciar a solitação para a realização do relatório.<br />
 Descrição: O sistema inicia quando o estagiário finaliza o Relatório Policial e o sistema encaminha para o Delegado. O Delegado irá analisar e verificar se o documento pode ou não ser inserido no sistema. Caso o documento possa ser inserido, o Sistema SPJ irá atribuir ele ao IP. Caso não possa o Delegado irá informar o erro, o Sistema SPJ devolverá para a secretaria, o estagiário irá refazer e o Sistema SPJ irá devolver para uma nova análise..<br />
 Tipo: Primário, essencial.<br />
-Referência: R1.0, R1.2, R1.3, R1.5, R1.6.<br />
+Referência: R1.0, R1.3, R1.4, R1.5, R1.6.<br />
 
 Sequências Típicas de Eventos:
 |                   Ação do Ator                                         |            Resposta do Sistema         | 
 |------------------------------------------------------------------------|----------------------------------------| 
-| 1- Solicitar o encerramento das investigações                          | 2- Encaminhar IP para análise          |
-| 3- Analisar IP                                                         | 4- Encaminhar para a Secretaria        |
+| 1- Finalizar Relatório Policial                                        | 2- Encaminhar IP para análise          |
+| 3- Analisar Relatório Policial                                         | 4- Permitir a atribuição do Relatório  |
 | Exceções:                                                                                                       |
-| No passo 3 o delegado não irá aceitar o enceramento das investigações  | 5- Encaminhar para o policial          |
+| No passo 3 o delegado não irá aceitar inseir o relatório no sistema    | -                                      |
+| No passo 5 o delegado irá informar os erros que constam no Relatório   | 6- Encaminhar para a secretaria        |
+| No passo 7 o estagiário irá refazer o Relatório                        | 8- Encaminhar para o Delegado          |
 
 ![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/assets/133797327/778913c3-318d-4718-8e58-f66257572561)
 
@@ -325,7 +327,7 @@ start
 partition SCDP-SCRP{
 :1 - Finalizar Relatório Policial;
 |Sistema SPJ|
-:2 - Encaminhar IP para análise;
+:2 - Encaminhar Relatório para análise;
 |Delegado|
 :3 - Analisar Relatório Policial;
 |Delegado|
@@ -334,13 +336,13 @@ if (Pode ser inserido no sistema?) then ([Sim])
   :4 - Permitir atribuição do Relatório no IP;
 else ([Não])
   |Delegado|
-  :5 - Informa os erros;
+  :5 - Informar os erros;
   |Sistema SPJ|
-  :6 - Encaminha para a Secretaria;
+  :6 - Encaminhar para a Secretaria;
   |Estagiário|
   :7 - Refazer Relatório;
   |Sistema SPJ|
-  :8 - Encaminha para o Delegado;
+  :8 - Encaminhar para nova análise;
   stop
   endif
 
