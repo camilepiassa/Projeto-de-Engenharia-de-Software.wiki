@@ -134,13 +134,13 @@ rectangle  "Sistema SPJ" {
 ###  2.2.2 Fluxos dos casos de uso
 
 ### 2.2.2.1 Caso de Uso expandido "Finalizar Inquérito Policial"
-Caso de Uso: Finalizar IP
-Atores: Delegado, Policial e estagiário.
-Propósito: Finalizar o Inquérito Policial e iniciar a solitação para a realização do relatório.
+Caso de Uso: Finalizar IP.<br />
+Atores: Delegado, Policial e estagiário.<br />
+Propósito: Finalizar o Inquérito Policial e iniciar a solitação para a realização do relatório.<br />
 Descrição: O Cliente chega ao balcão de atendimento e solicita um pedido do cardápio e efetua o
-pagamento.
-Tipo: Primário, essencial.
-Referência: R1.0, R1.2, R1.3, R1.5, R1.6.
+pagamento.<br />
+Tipo: Primário, essencial.<br />
+Referência: R1.0, R1.2, R1.3, R1.5, R1.6.<br />
 
 Sequências Típicas de Eventos:
 |                   Ação do Ator                                         |            Resposta do Sistema         | 
@@ -211,12 +211,12 @@ stop
 @enduml
 ```
 ### 2.2.2.2 Caso de Uso expandido "Realizar Relatório"
-Caso de Uso: Realizar o Relatório Policial
-Atores: Delegado, Policial e estagiário.
-Propósito: Realizar e enviar o relatório para conferência.
-Descrição: O sistema inicia quando o Delegado permite a realização do relatório e informa as anotações essenciais, o Sistema SPJ irá encaminhar o IP para a secretaria. O estagiário criará o relatório, o Sistema SPJ irá preencher os dados de forma automática, o estagiário irá conferir as informações automáticas, transcrever as oitivas e adicionar as anotações necessárias. Após isso o estagiário vai finalizar  o Relatório Policial e o Sistema SPJ enviará o Relatório Policial para análise.
-Tipo: Primário, essencial.
-Referência: R1.0, R1.1, R1.2, R1.4, R1.5, R1.6.
+Caso de Uso: Realizar o Relatório Policial<br />
+Atores: Delegado, Policial e estagiário.<br />
+Propósito: Realizar e enviar o relatório para conferência.<br />
+Descrição: O sistema inicia quando o Delegado permite a realização do relatório e informa as anotações essenciais, o Sistema SPJ irá encaminhar o IP para a secretaria. O estagiário criará o relatório, o Sistema SPJ irá preencher os dados de forma automática, o estagiário irá conferir as informações automáticas, transcrever as oitivas e adicionar as anotações necessárias. Após isso o estagiário vai finalizar  o Relatório Policial e o Sistema SPJ enviará o Relatório Policial para análise.<br />
+Tipo: Primário, essencial.<br />
+Referência: R1.0, R1.1, R1.2, R1.4, R1.5, R1.6.<br />
 
 Sequências Típicas de Eventos:
 |                   Ação do Ator                                         |            Resposta do Sistema         | 
