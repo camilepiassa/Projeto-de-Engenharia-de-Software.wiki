@@ -1,3 +1,15 @@
+<tbody style="width: 25%; border: 2px solid black;">
+<tr>
+<td>
+<img
+src=https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/blob/main/brasaoUnochapeco.png align=right
+width="70"
+height="85" />
+</td>
+</tr>
+<tr>
+</tbody>
+
 # UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
 # ESCOLA POLITÉCNICA
 # Título: "SISTEMA DE REGISTRO DE RELATÓRIOS POLICIAIS" 
@@ -307,3 +319,15 @@ IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements
 Specifications.<br />
 IEEE ISO/IEC/IEEE 29148 – 2011. IEEE Systems and software engineering —
 Life cycle processes — Requirements engineering
+
+<tbody style="width: 25%; border: 2px solid black;">
+<tr>
+<td>
+<img
+src=https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/blob/main/brasaoUnochapeco.png align=right
+width="70"
+height="85" />
+</td>
+</tr>
+<tr>
+</tbody>
