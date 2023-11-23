@@ -291,7 +291,20 @@ stop
 ```
 
 ### 2.2.2.3 Caso de Uso expandido "Conferir Relatório"
-O sistema inicia quando o estagiário finaliza o Relatório Policial e o sistema encaminha para o Delegado. O Delegado irá analisar e verificar se o documento pode ou não ser inserido no sistema. Caso o documento possa ser inserido, o Sistema SPJ irá atribuir ele ao IP. Caso não possa o Delegado irá informar o erro, o Sistema SPJ devolverá para a secretaria, o estagiário irá refazer e o Sistema SPJ irá devolver para uma nova análise.
+Caso de Uso: Conferir Relatório Policial.<br />
+Atores: Delegado, Policial e estagiário.<br />
+Propósito: Finalizar o Inquérito Policial e iniciar a solitação para a realização do relatório.<br />
+Descrição: O sistema inicia quando o estagiário finaliza o Relatório Policial e o sistema encaminha para o Delegado. O Delegado irá analisar e verificar se o documento pode ou não ser inserido no sistema. Caso o documento possa ser inserido, o Sistema SPJ irá atribuir ele ao IP. Caso não possa o Delegado irá informar o erro, o Sistema SPJ devolverá para a secretaria, o estagiário irá refazer e o Sistema SPJ irá devolver para uma nova análise..<br />
+Tipo: Primário, essencial.<br />
+Referência: R1.0, R1.2, R1.3, R1.5, R1.6.<br />
+
+Sequências Típicas de Eventos:
+|                   Ação do Ator                                         |            Resposta do Sistema         | 
+|------------------------------------------------------------------------|----------------------------------------| 
+| 1- Solicitar o encerramento das investigações                          | 2- Encaminhar IP para análise          |
+| 3- Analisar IP                                                         | 4- Encaminhar para a Secretaria        |
+| Exceções:                                                                                                       |
+| No passo 3 o delegado não irá aceitar o enceramento das investigações  | 5- Encaminhar para o policial          |
 
 ![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/assets/133797327/778913c3-318d-4718-8e58-f66257572561)
 
