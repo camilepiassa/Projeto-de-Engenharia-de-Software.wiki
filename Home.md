@@ -121,7 +121,9 @@ rectangle  "Sistema SPJ" {
 
 ###  2.2.2 Fluxos dos casos de uso
 
-### 2.2.2.1 Caso de Uso expandido "Solicitar Relatório"
+### 2.2.2.1 Caso de Uso expandido "Finalizar Inquérito Policial"
+| 
+
 O sistema se inicia quando o Policial solicita o encerramento das investigações, assim o Sistema SPJ encaminha o IP para o Delegado que irá analisar e optar se está pronto para ser finalizado. Caso o Delegado optar por finalizar o Inquérito o sistema encaminhará o IP para o estagiário, senão o sistema devolverá ao policial.
 
 ![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/assets/133797327/1edfebee-7375-4299-b9a0-db54636193c3)
@@ -293,3 +295,15 @@ stop
 }
 @enduml
 ```
+## 2.3 Requisitos não-funcionais
+
+## 2.4 Objetos/Classes
+
+## 3 Análise de UCP
+
+### Referências:
+
+IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements
+Specifications.<br />
+IEEE ISO/IEC/IEEE 29148 – 2011. IEEE Systems and software engineering —
+Life cycle processes — Requirements engineering
