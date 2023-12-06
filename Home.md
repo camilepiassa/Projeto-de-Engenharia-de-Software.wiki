@@ -136,9 +136,8 @@ rectangle  "Sistema SPJ" {
 ### 2.2.2.1 Caso de Uso expandido "Finalizar Inquérito Policial"
 Caso de Uso: Finalizar IP.<br />
 Atores: Delegado, Policial e estagiário.<br />
-Propósito: Finalizar o Inquérito Policial e iniciar a solitação para a realização do relatório.<br />
-Descrição: O Cliente chega ao balcão de atendimento e solicita um pedido do cardápio e efetua o
-pagamento.<br />
+Propósito: Iniciar a solitação para a realização do relatório.<br />
+Descrição: O Sistema inicia quando o Policial responsável pelo Inquérito Policial realiza a solicitação para que o IP seja finalizado. Após o Delegado analisar o Inquérito Policial ele irá optar entre permitir ou não que o Inquérito Policial seja fechado. Caso ele não permita o fechamento do IP ele irá ser encaminhado novamente para o Policial responsável.<br />
 Tipo: Primário, essencial.<br />
 Referência: R1.0, R1.2, R1.3, R1.4, R1.5, R1.6.<br />
 
