@@ -353,13 +353,12 @@ stop
 ## 2.3 Requisitos não-funcionais
 
 ### 2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)
-Não se aplica.
+
 ### 2.3.2 Requisitos de dados persistentes (Sistemas de gerenciamento de banco de dados e modelo de persistência)
-Não se aplica.
+
 ### 2.3.3 Restrições ao desenho
-Não se aplica.
+
 ### 2.3.4 Atributos de Qualidade
-Não se aplica.
 
 2.4 Objetos/Classes
 
