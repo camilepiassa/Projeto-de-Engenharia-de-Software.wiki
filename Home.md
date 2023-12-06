@@ -373,62 +373,63 @@ Não se aplica.
 ' Definindo as classes
 
 class Delegado {
-  - endereco: String
   - nome: String
-  - bairro: string
+  - id: int
+  - horario: Time
 }
 
 class Policial {
   - nome: String
+  - id: int
+  - horario: Time
 }
 
 class Estagiário {
   - nome: String
-  - cargo: String
+  - horario: Time
 }
 
 class Secreetaria {
   - nome: String
   - crm: String
-  - horario: Time
 }
 
 class Relatório {
-  - dia: String
-  - hora: Time
+  - número: int
+  - tipo: string
 }
 
 class Anotações {
-  - dia: String
-  - hora: Time
+  - número: int
+  - tipo: string
 }
 
 class InquéritoPolicial {
-  - data: Date
+  - número: int
+  - tipo: string
 }
 
 class Sistema {
-  - data: Date
+  
 }
 
 ' Relações de associação com multiplicidades e direções
 
 Estagiário "*" -- "*" Relatório : realiza >
 
-Delegado"*" -- "*" Relatório : analisa >
-Delegado"*" -- "*" Relatório : assina >
-Delegado"*" -- "*" InquéritoPolicial : analisa >
-Delegado"*" -- "*" Anotações : informa >
+Delegado"1" -- "*" Relatório : analisa >
+Delegado"1" -- "*" Relatório : assina >
+Delegado"1" -- "*" InquéritoPolicial : analisa >
+Delegado"1" -- "*" Anotações : informa >
 Policial "*" -- "*" InquéritoPolicial : finaliza >
 Policial "*" -- "*" InquéritoPolicial : gera >
-
-Sistema "*" -- "*" InquéritoPolicial : preecher dados já informados no>
-Sistema "*" -- "*" InquéritoPolicial : possui>
-Sistema "*" -- "*" Relatório : possui>
+Sistema "1" -- "*" InquéritoPolicial : preecher dados já informados no>
+Sistema "1" -- "*" InquéritoPolicial : possui>
+Sistema "1" -- "*" Relatório : possui>
 Estagiário "*" -- "*" Relatório : gera >
 Estagiário "*" -- "*" Relatório : insere>
 Estagiário "*" -- "*" Relatório : inserir oitivas no >
-Estagiário "*" -- "*" Secretaria : trabalha >
+Estagiário "*" -- "*" Secretaria : trabalha na>
 Relatório "*" -- "*" Anotações : utiliza>
 
 @enduml
