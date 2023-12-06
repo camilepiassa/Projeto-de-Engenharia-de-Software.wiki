@@ -364,7 +364,7 @@ stop
 
 ### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)
 
-![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/blob/main/dominio.png)
+![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/blob/main/DiagramadeDominio.png)
 
 ```
 @startuml
@@ -413,20 +413,18 @@ class Sistema {
 
 ' Relações de associação com multiplicidades e direções
 
-Estagiário "*" -- "*" Relatório : realiza >
 Delegado"1" -- "*" Relatório : analisa >
 Delegado"1" -- "*" Relatório : assina >
 Delegado"1" -- "*" InquéritoPolicial : analisa >
 Delegado"1" -- "*" Anotações : informa >
 Policial "*" -- "*" InquéritoPolicial : finaliza >
 Policial "*" -- "*" InquéritoPolicial : gera >
-Sistema "1" -- "*" InquéritoPolicial : preecher dados já informados no >
+Sistema "1" -- "*" Relatório : preeche dados já informados no >
 Sistema "1" -left- "*" InquéritoPolicial : possui >
 Sistema "1" -- "*" Relatório : possui >
 Estagiário "*" -- "*" Relatório : gera >
-Estagiário "*" -- "*" Relatório : insere >
-Estagiário "*" -- "*" Relatório : inserir oitivas no >
-Relatório "*" -- "*" Anotações : utiliza >
+Estagiário "*" -- "*" Relatório : insere oitivas no >
+Relatório "*" -left- "*" Anotações : utiliza >
 
 @enduml
 ```
