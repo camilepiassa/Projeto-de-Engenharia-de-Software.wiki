@@ -392,7 +392,7 @@ class Estagiário {
   - horario: Time
 }
 
-class Relatório {
+class RelatórioPolicial {
   - número: int
   - tipo: string
 }
@@ -407,26 +407,27 @@ class InquéritoPolicial {
   - tipo: string
 }
 
-class Sistema {
+class SPJ {
   
 }
 
 ' Relações de associação com multiplicidades e direções
 
-Delegado"1" -- "*" Relatório : analisa >
-Delegado"1" -- "*" Relatório : assina >
+Delegado"1" -- "*" RelatórioPolicial : analisa >
+Delegado"1" -- "*" RelatórioPolicial : assina >
 Delegado"1" -- "*" InquéritoPolicial : analisa >
 Delegado"1" -- "*" Anotações : informa >
 Policial "*" -- "*" InquéritoPolicial : finaliza >
 Policial "*" -- "*" InquéritoPolicial : gera >
-Sistema "1" -- "*" Relatório : preeche dados já informados no >
-Sistema "1" -left- "*" InquéritoPolicial : possui >
-Sistema "1" -- "*" Relatório : possui >
-Estagiário "*" -- "*" Relatório : gera >
-Estagiário "*" -- "*" Relatório : insere oitivas no >
-Relatório "*" -left- "*" Anotações : utiliza >
+SPJ "1" -- "*" RelatórioPolicial : preeche dados já informados no >
+SPJ "1" -left- "*" InquéritoPolicial : possui >
+SPJ "1" -- "*" RelatórioPolicial : possui >
+Estagiário "*" -- "*" RelatórioPolicial : gera >
+Estagiário "*" -- "*" RelatórioPolicial : insere oitivas no >
+RelatórioPolicial "*" -left- "*" Anotações : utiliza >
 
 @enduml
+
 ```
 ### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso).
 ### 2.4.3 Contratos (das Operações do DSS)
