@@ -108,8 +108,8 @@ SISTEMA DE CRIAÇÃO DE DOCUMENTOS POLICIAIS - SCDP - SISTEMA DE CRIAÇÃO DE RE
 actor Delegado 
 actor Policial
 actor Estagiário
-actor Sistema
-rectangle  "Sistema SPJ" {
+actor SPJ
+rectangle  "SISTEMA DE REGISTRO DE RELATÓRIOS POLICIAIS" {
   Estagiário -- (Realizar Relatório)
   Delegado -- (Analisar Relatório)
   Delegado -- (Assinar Relatório)
@@ -117,10 +117,10 @@ rectangle  "Sistema SPJ" {
   Delegado -- (Analisar Inquérito)
   Policial -- (Finalizar Inquérito)
   Estagiário -- (Inserir Relatório)
-  Sistema -- (Inserir Relatório)
-  Sistema -- (Finalizar Inquérito)
-  Sistema - (Analisar Inquérito)
-  Sistema -- (Analisar Relatório)
+  SPJ -- (Inserir Relatório)
+  SPJ -- (Finalizar Inquérito)
+  SPJ - (Analisar Inquérito)
+  SPJ -- (Analisar Relatório)
   (Realizar Relatório) ..> (Finalizar Inquérito) 
   (Inserir Relatório) ..> (Realizar Relatório) : <include>
  (Inserir Relatório) ..> (Analisar Relatório) : <include>
