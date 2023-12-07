@@ -364,7 +364,7 @@ stop
 
 ### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)
 
-![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/blob/main/Diagrama%20de%20Dominio.png)
+![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/blob/main/Diagrama%20de%20Dominio%20Pronto%20Atualizado.png)
 
 ```
 @startuml
