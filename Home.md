@@ -129,7 +129,7 @@ rectangle  "SISTEMA DE REGISTRO DE RELATÓRIOS POLICIAIS" {
 }
 ```
 
-![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/assets/133797327/07a10f5a-6916-4660-9d92-31b9840e3596)
+![image](https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/blob/main/SISTEMA%20DE%20REGISTRO%20DE%20RELATORIOS%20POLICAIS.png)
 
 ###  2.2.2 Fluxos dos casos de uso
 
