@@ -520,6 +520,7 @@ Para simplificar, utilizaremos a média de 20 horas por Ponto de Casos de Uso
 |--------------------------------|--------------|------|	
 |Estimativa do Custo de Desenvolvimento=| 750,06|* 150|R$ 112.509,00|
 
+https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/blob/main/3%20analise%20UCP.xlsx%20-%20P%C3%A1gina1.pdf
 
 ### Referências:
 
