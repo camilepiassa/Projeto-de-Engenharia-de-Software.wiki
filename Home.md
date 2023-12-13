@@ -504,7 +504,7 @@ TCF = 0,9
 Para simplificar, utilizaremos a média de 20 horas por Ponto de Casos de Uso	
 |USE CASE POINTS|MÉDIA DE HORAS|TOTAL DE HORAS DE TRABALHO|
 |----------------|------------------|-----|	
-|Tempo Estimado =|	37,53	*|20|750,6|	
+|Tempo Estimado = 37,53	*|20|750,6|	
 
 
 ### Estimativa de Custo de Desenvolvimento: 
@@ -518,7 +518,7 @@ Para simplificar, utilizaremos a média de 20 horas por Ponto de Casos de Uso
 			
 |NÚMERO DE CASOS DE USO ESTIMADOS|MÉDIA DE HORAS|TOTAL:|
 |--------------------------------|--------------|------|	
-|Estimativa do Custo de Desenvolvimento=| 750,06|* 150|R$ 112.509,00|
+|Estimativa do Custo de Desenvolvimento= 750,06|* 150|R$ 112.509,00|
 
 https://github.com/camilepiassa/Projeto-de-Engenharia-de-Software/blob/main/3%20analise%20UCP.xlsx%20-%20P%C3%A1gina1.pdf
 
